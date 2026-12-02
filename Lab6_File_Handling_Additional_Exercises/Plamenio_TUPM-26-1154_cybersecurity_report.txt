@@ -1,0 +1,27 @@
+CYBERSECURITY INCIDENT ANALYSIS REPORT
+======================================
+Student: Plamenio (TUPM-26-1154)
+Target Year: 2019
+Total Records in Dataset: 3000
+Incidents in Target Year: 263
+Total Financial Loss (USD Millions): 13134.69
+Average Financial Loss (USD Millions): 49.94
+
+Incident Count per Attack Type:
+  - Phishing: 45
+  - Ransomware: 38
+  - Malware: 43
+  - Man-in-the-Middle: 44
+  - SQL Injection: 45
+  - DDoS: 48
+
+Five Costliest Incidents:
+  1. Germany | Phishing | Target: Healthcare | Loss: $99.97M
+  2. Russia | Man-in-the-Middle | Target: Retail | Loss: $99.53M
+  3. UK | Phishing | Target: Education | Loss: $99.45M
+  4. Germany | Ransomware | Target: Government | Loss: $99.3M
+  5. Australia | SQL Injection | Target: Government | Loss: $99.2M
+
+Filtered CSV File: Plamenio_TUPM-26-1154_cybersecurity_2019.csv
+JSON Summary File: Plamenio_TUPM-26-1154_cybersecurity_summary.json
+Backup JSON File: ..\backup\Plamenio_TUPM-26-1154_cybersecurity_summary.json (Exists: True)
