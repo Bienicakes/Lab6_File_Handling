@@ -1,0 +1,5 @@
+Student: Plamenio
+Student ID: TUPM-26-1154
+Seed digit: 4
+ID sum: 19
+Verification value: 156

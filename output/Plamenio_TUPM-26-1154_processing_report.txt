@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+--------------------------------------
+Last Name: Plamenio
+Student ID: TUPM-26-1154
+Seed Digit: 4
+ID Sum: 19
+Verification Value: 156
+Dataset Sample Size: 69
+Valid Records: 69
+Average Global Active Power: 4.041
+JSON File: Plamenio_TUPM-26-1154_record.json
+Backup File: Plamenio_TUPM-26-1154_record.csv
